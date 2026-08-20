@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z Luxury — HERE TO BE SPECIAL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="scent-trail" aria-hidden="true">
+    <div class="scent-trail__line"></div>
+    <div class="scent-trail__dot" id="trailDot"></div>
+  </div>
+
+  <header class="nav">
+    <div class="nav__mark">Z</div>
+  </header>
+
+  <section class="main">
+    <div class="main__particles" id="particles"></div>
+
+    <div class="main__content">
+      <p class="eyebrow">Maison de Parfum — Est. 2025</p>
+      <h1 class="main__title">Z <em>Luxury</em></h1>
+      <p class="main__tagline">SIMPLE START, BIG DREAM, LUXURY FRAGRANCE</p>
+    </div>
+
+    <div class="main__bottle" aria-hidden="true">
+      
+    </div>
+
+    <a href="#story" class="main__scroll-cue">↓ discover</a>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story__grid">
+      <div class="story__text">
+        <p class="eyebrow">The House</p>
+        <h2>Made with care,<br>worn with ease.</h2>
+        <p class="story__body">
+          Z LUXURY IS MADE BY ME ZEYAD AHMED ADEL, I STARTED THIS ITI PROJECT TO FOLLOW MY DREAM
+          TO BE ONE OF THE BIGGEST LOCAL BRAND'S EVER SO I SHOULD BE PROUD OF MYSELF AND
+          TO FOLLOW THIS DREAM I WANT YOU TO HELP ME TO BE THE BIGGEST IN THIS FIELD
+          THANK YOU FOR READING THIS MESSAGE !!
+        </p>
+      </div>
+
+      <div class="story__stat">
+        <span class="story__stat-num">
+          12<span class="story__stat-unit">hrs</span>
+        </span>
+        <span class="story__stat-label">average time on skin</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="pyramid" id="pyramid">
+    <p class="eyebrow eyebrow--center">The best sellers</p>
+    <h2 class="pyramid__title">Three perfume. One taste.</h2>
+
+    <div class="pyramid__tiers">
+      <div class="tier" data-tier="top">
+        <span class="tier__mono">bleu de channel</span>
+        <h3>Bergamot - Pink Pepper</h3>
+        <p>The first few minutes — light and fresh.</p>
+      </div>
+
+      <div class="tier" data-tier="heart">
+        <span class="tier__mono">oud for greatness</span>
+        <h3>Oud - Bulgarian Rose</h3>
+        <p>The hours after — warm and gentle.</p>
+      </div>
+
+      <div class="tier" data-tier="base">
+        <span class="tier__mono">tom ford ombre leather</span>
+        <h3>Amber - Dark Musk</h3>
+        <p>What's left by evening — soft and gentle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottle-feature" id="bottle">
+    <div class="bottle-feature__visual">
+      <div class="bottle-feature__glow"></div>
+
+      <svg viewBox="0 0 200 340" class="bottle-svg bottle-svg--large">
+        <rect x="85" y="10" width="30" height="35" rx="4" fill="#B4884D"/>
+        <rect x="90" y="0" width="20" height="14" rx="3" fill="#F1E9DC"/>
+        <rect x="45" y="45" width="110" height="270" rx="18" fill="#16362A" stroke="#B4884D" stroke-width="2"/>
+        <rect x="60" y="130" width="80" height="90" fill="none" stroke="#B4884D" stroke-width="1" opacity="0.5"/>
+        <text x="100" y="180" text-anchor="middle" fill="#B4884D" font-family="Space Mono" font-size="10">tester 50ml</text>
+      </svg>
+    </div>
+
+    <div class="bottle-feature__text">
+      <p class="eyebrow">HIGH QUALITY FRAGRANCE</p>
+      <h2>SIMPLE TESTER BOTTLE</h2>
+
+      <p class="bottle-feature__desc">
+        Our first formula. Poured by hand into 50ml glass bottles,
+        each one numbered. Made in small batches, not mass produced.
+      </p>
+
+      <div class="bottle-feature__price">
+        EGP 250<span>/ 50ml</span>
+      </div>
+
+      <button class="cta">Learn More</button>
+    </div>
+  </section>
+
+  <section class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>OUD</span><span>•</span>
+      <span>BERGAMOT</span><span>•</span>
+      <span>BULGARIAN ROSE</span><span>•</span>
+      <span>AMBER</span><span>•</span>
+      <span>DARK MUSK</span><span>•</span>
+      <span>PINK PEPPER</span><span>•</span>
+      <span>SANDALWOOD</span><span>•</span>
+      <span>OUD</span><span>•</span>
+      <span>BERGAMOT</span><span>•</span>
+      <span>BULGARIAN ROSE</span><span>•</span>
+      <span>AMBER</span><span>•</span>
+      <span>DARK MUSK</span><span>•</span>
+      <span>PINK PEPPER</span><span>•</span>
+      <span>SANDALWOOD</span><span>•</span>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="footer__grid">
+
+      <div>
+        <div class="nav__mark">Z</div>
+        <p class="footer__tagline">Cairo — Ismailia — by appointment</p>
+      </div>
+
+      <form class="footer__form" id="newsletterForm">
+        <label for="email">FOR ANY DETAILS OR QUESTIONS PLEASE CONTACT US</label>
+
+        <div class="footer__form-row">
+          <input type="email" id="email" placeholder="your@email.com" required>
+          <button type="submit">CONTACT US</button>
+        </div>
+
+        <p class="footer__form-msg" id="formMsg"></p>
+      </form>
+
+    </div>
+
+    <p class="footer__copy">© 2025 Z Luxury. All scents reserved.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
